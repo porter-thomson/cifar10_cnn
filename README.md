@@ -88,9 +88,15 @@ truck             11          52     4    6     0    1     2      0     9    915
 ```
 
 ## References
-https://docs.pytorch.org/docs/2.13/index.html PyTorch Documentation, used when looking up the methods and parameters for forward propagation (Conv2d, BatchNorm2d, MaxPool2d).
-https://www.youtube.com/watch?v=JHWqWIoac2I Video walkthrough implenting a neural network in PyTorch.
-https://www.youtube.com/watch?v=tHL5STNJKag More PyTorch walkthroughs...
-https://www.youtube.com/watch?v=YRhxdVk_sIs Really great explanation of a CNN with visuals.
-https://www.youtube.com/watch?v=jDe5BAsT2-Y Another video about CNN explanation
-https://medium.com/@BurtMcGurt/a-practical-guide-to-data-augmentation-in-pytorch-with-examples-and-visualizations-761ad5c2a903 Article on Data Augmentation with PyTorch
+- https://docs.pytorch.org/docs/2.13/index.html
+PyTorch Documentation, used when looking up the methods and parameters for forward propagation (Conv2d, BatchNorm2d, MaxPool2d).
+- https://www.youtube.com/watch?v=JHWqWIoac2I
+Video walkthrough implenting a neural network in PyTorch.
+- https://www.youtube.com/watch?v=tHL5STNJKag
+More PyTorch walkthroughs...
+- https://www.youtube.com/watch?v=YRhxdVk_sIs
+Really great explanation of a CNN with visuals.
+- https://www.youtube.com/watch?v=jDe5BAsT2-Y
+Another video about CNN explanation
+- https://medium.com/@BurtMcGurt/a-practical-guide-to-data-augmentation-in-pytorch-with-examples-and-visualizations-761ad5c2a903
+Article on Data Augmentation with PyTorch
