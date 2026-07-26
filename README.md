@@ -63,6 +63,7 @@ Evaluate and save misclassified test images (organized into folders by true clas
 ```bash
 python3 evaluate.py --path checkpoint.pth --save-misclassified
 ```
+However, be aware that the images are only 32x32 pixels and are hard to make out when viewed at a full size on a modern screen.
 
 ## Results
 
