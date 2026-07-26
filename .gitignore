@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.data/
+checkpoint.pth
+model_checkpoints/
+misclassified/
